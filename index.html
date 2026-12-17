@@ -247,7 +247,7 @@
       justify-content: center;
       align-items: center;
       border: 3px solid var(--white);
-      color: var(--white);
+      color: var(--text-dark);
       border-radius: 12px;
       /* padding: 6px; */
       font-weight: bold;
@@ -257,6 +257,7 @@
     .schedule>.activity {
       flex-grow: 1;
       flex-shrink: 1;
+      min-width: 0;
       background-color: var(--white);
       border-radius: 12px;
       padding: 10px;
@@ -274,6 +275,17 @@
       margin-bottom: 15px;
       font-size: 150%;
       color: var(--underwater-blue);
+    }
+
+    @media (max-width: 480px) {
+      .schedule,
+      .schedule.reverse {
+        flex-direction: column;
+      }
+
+      .schedule>.time {
+        padding: 6px;
+      }
     }
 
     .button {
@@ -427,6 +439,7 @@
     <div>Gleam Gathering 2027</div>
     <nav>
       <a href="#speakers" class="button">Speakers</a>
+      <a href="#schedule" class="button">Schedule</a>
       <a href="#venue" class="button">Venue</a>
       <a href="#call-for-talks" class="button">Call for Talks</a>
       <a href="#sponsor" class="button">Sponsor</a>
@@ -520,6 +533,108 @@
           <img src="https://gleam.run/images/lucy/lucypinkbg.svg" alt="">
           <h3>And you?</h3>
           <p>Sign up on the day to give a <strong>lightning talk</strong>.</p>
+        </div>
+      </div>
+    </section>
+    <section id="schedule" class="alt">
+      <h2>Schedule</h2>
+      <div class="schedule reverse">
+        <span class="time">09:00 - 09:30</span>
+        <div class="activity">
+          <h3>Doors open</h3>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">09:30 - 09:40</span>
+        <div class="activity">
+          <h3>Welcome</h3>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">09:40 - 10:10</span>
+        <div class="activity">
+          <h3>Gleam that makes me happy</h3>
+          <h4>Louis Pilfold</h4>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">10:15 - 10:45</span>
+        <div class="activity">
+          <h3>Lucy was Replaced: running real Gleam inside a Python game</h3>
+          <h4>Sam Zanca</h4>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">10:45 - 11:15</span>
+        <div class="activity">
+          <h3>Coffee break</h3>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">11:15 - 12:00</span>
+        <div class="activity">
+          <h3>I was told, there would be hardware</h3>
+          <h4>Nathaniel Johnson</h4>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">12:05 - 12:35</span>
+        <div class="activity">
+          <h3>Fullstack gleam in production : Goaty Football, a neighbourhood football matchmaking platform</h3>
+          <h4>Alexander Van Damme</h4>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">12:35 - 13:50</span>
+        <div class="activity">
+          <h3>Lunch</h3>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">13:50 - 14:20</span>
+        <div class="activity">
+          <h3>Accessibility by Design: A Type-Safe Approach in Lustre</h3>
+          <h4>Ariadne Engelbrecht</h4>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">14:25 - 15:10</span>
+        <div class="activity">
+          <h3>Talk to be announced</h3>
+          <h4>Speaker to be announced</h4>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">15:15 - 15:55</span>
+        <div class="activity">
+          <h3>Lightning talks</h3>
+          <p>Sign up on the day to give a lightning talk.</p>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">15:55 - 16:25</span>
+        <div class="activity">
+          <h3>Coffee break</h3>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">16:25 - 16:55</span>
+        <div class="activity">
+          <h3>Decision Trees and Dead Bindings</h3>
+          <h4>John Downey</h4>
+        </div>
+      </div>
+      <div class="schedule">
+        <span class="time">17:00 - 17:30</span>
+        <div class="activity">
+          <h3>The what, why, and how of components in Lustre</h3>
+          <h4>Hayleigh Thompson</h4>
+        </div>
+      </div>
+      <div class="schedule reverse">
+        <span class="time">17:30 - 17:50</span>
+        <div class="activity">
+          <h3>Closing remarks</h3>
         </div>
       </div>
     </section>
